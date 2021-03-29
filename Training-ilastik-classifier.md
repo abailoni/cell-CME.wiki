@@ -9,7 +9,7 @@ See the ilastik [documentation page](https://www.ilastik.org/documentation/objec
     - Either you create one ilastik project for each group of images and you import one/two images from each group into ilastik (best option)
     - Otherwise, you create one single ilastik project and import one image per group 
 
-
+### Object segmentation pipeline
 Once you created a new ilastik "Pixel Classification + Object Classification" project, proceed as follows:
 - **1. Input data:** Load at least one (or more) of the images you selected
 - **2. Feature Selection:** Select all features
@@ -35,6 +35,7 @@ Once you created a new ilastik "Pixel Classification + Object Classification" pr
 	- Then click on export all
 	- A sequence of .h5 files will be created in the folder containing the original images (with *Object_Identities* in their names)
 
+### Batch processing from command line
 Once you are happy with your classifier and you want to apply it to other similar images, you can use the **command line interface** of ilastik to process all your images together:
 - `/Applications/ilastik-1.3.3post3-OSX.app/Contents/ilastik-release/run_ilastik.sh --headless --project=<PATH-TO-ILASTIK-PROJECT> <PATH-TO-IMAGE-1> <PATH-TO-IMAGE-2> <PATH-TO-IMAGE-3>`
 - This command works for Mac: [here](https://www.ilastik.org/documentation/basics/headless) you find the commands for linux or windows
