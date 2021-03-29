@@ -1,4 +1,4 @@
-See the ilastik [documentation page](https://www.ilastik.org/documentation/objects/objects) for a detailed description of all the options with screenshots: 
+See the ilastik [documentation page](https://www.ilastik.org/documentation/objects/objects) for a detailed description of all the options with screenshots.
 
 
 - Main ideas behind ilastik projects:
