@@ -1,3 +1,6 @@
+See the ilastik [documentation page](https://www.ilastik.org/documentation/objects/objects) for a detailed description of all the options with screenshots: 
+
+
 - Find a group of images that are similar enough
 - Create a new ilastik "Pixel Classification + Object Classification" project or load one
 - **1. Input data:** Load at least one (or more) of the images you selected
