@@ -1,8 +1,15 @@
 See the ilastik [documentation page](https://www.ilastik.org/documentation/objects/objects) for a detailed description of all the options with screenshots: 
 
 
-- Find a group of images that are similar enough
-- Create a new ilastik "Pixel Classification + Object Classification" project or load one
+- Main ideas behind ilastik projects:
+        - One classifier == one ilastik project
+	- You could have one ilastik project per image (lot of work)
+	- Or you could have one ilastik project trained with one single image (little work, but poor results because it won't generalize well to different types of images)
+	- **Best solution**:
+		- Find groups of images that look similar enough 
+                - Either you create one ilastik project for each group of images and you train each of them using one/two images from each group (best option)
+                - Otherwise, you create one single ilastik project and add one image per group to it  
+- Create a new ilastik "Pixel Classification + Object Classification" project
 - **1. Input data:** Load at least one (or more) of the images you selected
 - **2. Feature Selection:** Select all features
 - **3. Training**
