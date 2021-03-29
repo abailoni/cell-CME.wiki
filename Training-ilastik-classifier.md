@@ -1,15 +1,16 @@
 See the ilastik [documentation page](https://www.ilastik.org/documentation/objects/objects) for a detailed description of all the options with screenshots.
 
+- Main ideas behind ilastik projects: 
+  - One classifier == one ilastik project
+  - You could have one ilastik project per image (lot of work)
+  - Or you could have one ilastik project trained with one single image (little work, but poor results because it won't generalize well to different types of images)
+  - **Best solution**:
+    - Find groups of images that look similar enough                 
+    - Either you create one ilastik project for each group of images and you import one/two images from each group into ilastik (best option)
+    - Otherwise, you create one single ilastik project and import one image per group 
 
-- Main ideas behind ilastik projects:
-        - One classifier == one ilastik project
-	- You could have one ilastik project per image (lot of work)
-	- Or you could have one ilastik project trained with one single image (little work, but poor results because it won't generalize well to different types of images)
-	- **Best solution**:
-		- Find groups of images that look similar enough 
-                - Either you create one ilastik project for each group of images and you train each of them using one/two images from each group (best option)
-                - Otherwise, you create one single ilastik project and add one image per group to it  
-- Create a new ilastik "Pixel Classification + Object Classification" project
+
+Once you created a new ilastik "Pixel Classification + Object Classification" project, proceed as follows:
 - **1. Input data:** Load at least one (or more) of the images you selected
 - **2. Feature Selection:** Select all features
 - **3. Training**
@@ -33,6 +34,7 @@ See the ilastik [documentation page](https://www.ilastik.org/documentation/objec
 	- As a source, select *Object Identities*
 	- Then click on export all
 	- A sequence of .h5 files will be created in the folder containing the original images (with *Object_Identities* in their names)
-- Once you are happy with your classifier and you want to apply it to other similar images, you can use the **command line interface** of ilastik to process all your images together:
-	- `/Applications/ilastik-1.3.3post3-OSX.app/Contents/ilastik-release/run_ilastik.sh --headless --project=<PATH-TO-ILASTIK-PROJECT> <PATH-TO-IMAGE-1> <PATH-TO-IMAGE-2> <PATH-TO-IMAGE-3>`
-	- This command works for Mac: [here](https://www.ilastik.org/documentation/basics/headless) you find the commands for linux or windows
+
+Once you are happy with your classifier and you want to apply it to other similar images, you can use the **command line interface** of ilastik to process all your images together:
+- `/Applications/ilastik-1.3.3post3-OSX.app/Contents/ilastik-release/run_ilastik.sh --headless --project=<PATH-TO-ILASTIK-PROJECT> <PATH-TO-IMAGE-1> <PATH-TO-IMAGE-2> <PATH-TO-IMAGE-3>`
+- This command works for Mac: [here](https://www.ilastik.org/documentation/basics/headless) you find the commands for linux or windows
